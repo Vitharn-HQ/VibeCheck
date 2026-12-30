@@ -16,3 +16,7 @@ Base commit: `44ad3d382331f15f7fbc3c81389371c0a2c8da4f` (master).
 
 ## Remaining work
 Evaluate actual product requirements and all controls with real browser test environment. The existing UI and backend are examples, not production services. Validate dependency lock and security review before any public deployment. This branch is for review, master untouched.
+
+## Follow-up browser verification
+
+Installed isolated Chromium executable became available after initial test. Browser mount on 1280px and 390px passed with all external network blocked. Initial horizontal overflow was detected and repaired with responsive wrapping and bounded decoration. Rebuilt locally and reran both viewport checks: document scrollWidth equals viewport 1280/390, zero right overflow elements and zero page JS errors. This is a responsive smoke test, not full functional or real integration assurance.
