@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{margin:0;min-width:320px;font-family:system-ui,sans-serif}.glass-card{background:rgba(127,127,127,.07);border:1px solid rgba(127,127,127,.22);border-radius:16px}.gradient-text{color:#60a5fa} 
+body{display:block!important;width:100%} .lab-audit-notice{display:flex;flex-direction:column;gap:4px;padding:12px 18px;background:#fff6d8;color:#422c0e;font:14px/1.5 system-ui,sans-serif;border-bottom:2px solid #d8a62c;position:relative;z-index:9999}.lab-audit-notice strong{font-weight:700}.lab-audit-notice span{max-width:105ch}button:disabled{opacity:.55;cursor:not-allowed} @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important}}

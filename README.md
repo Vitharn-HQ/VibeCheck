@@ -1,20 +1,15 @@
-# VibeCheck | Crowd Mood Analysis
-> A Vitarn-HQ Project Factory Production
+# VibeCheck — Vitharn Labs prototype
 
-![Social Dashboard](https://img.shields.io/badge/UI-Cyber_Vibe_Pro-purple)
-![Real-time](https://img.shields.io/badge/Tech-Mood_Analysis-indigo)
-![Project Type](https://img.shields.io/badge/Category-Social_Analytics-green)
+> Crowd dashboard simulation. This is not a production service.
 
-## 🌟 Introduction
-VibeCheck is a professional-grade crowd sentiment platform. It provides real-time insights into the collective emotion and engagement levels of a crowd, giving event managers the power to optimize the attendee experience as it happens.
+## Run the isolated UI
 
-## 📁 Project Structure
-- `code/`: Crowd simulation API (FastAPI) and mood dashboard (React).
-- `docs/`: Technical specifications and social sentiment reports.
+```sh
+cd code
+npm install --ignore-scripts
+npm run dev -- --host 127.0.0.1
+# Build
+npm run build
+```
 
-## 🚀 Quick Start
-1. Start the mood engine: `cd code && python main.py`
-2. Start the VibeCheck dashboard: `cd code && npm run dev`
-
----
-© 2026 Vitarn-HQ. All rights reserved.
+See [audit findings](docs/Labs-Audit.md) for actual implemented capabilities, limits and test evidence. Original design intent remains under docs/Abstract.md. Backend examples, where present, are not required for the browser prototype and are not authorized for production use.
